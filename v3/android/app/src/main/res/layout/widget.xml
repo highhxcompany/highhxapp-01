@@ -1,0 +1,1 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/capture" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:background="#185848" android:textColor="#FFFFFF" android:text="＋  Quick note"/>

@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--bg:#fff;--text:#1d1d1f;--mute:#8a8a90;--acc:#ff9f0a}
+@media(prefers-color-scheme:dark){:root{--bg:#2a2a2d;--text:#f2f2f4;--mute:#98989f}}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);overflow:hidden}
+body{font:13px -apple-system,"Helvetica Neue",sans-serif;color:var(--text);padding:15px 22px;-webkit-font-smoothing:antialiased}
+label{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+input{width:100%;border:0;outline:0;background:none;color:var(--text);font:20px -apple-system,"Helvetica Neue",sans-serif;padding:8px 0;caret-color:var(--acc)}
+</style></head><body>
+<label id="l">⚡ Quick idea → Inbox</label>
+<input id="i" placeholder="Type it, press Enter" autocomplete="off" spellcheck="false">
+<script>
+const i=document.getElementById('i'),l=document.getElementById('l');
+const done=()=>{try{webkit.messageHandlers.jot.postMessage('close')}catch(e){}};
+window.reset=()=>{i.value='';l.textContent='⚡ Quick idea → Inbox';i.focus()};
+i.onkeydown=async e=>{
+  if(e.key==='Escape'){done();return}
+  if(e.key==='Enter'&&i.value.trim()){
+    e.preventDefault();
+    try{
+      const r=await fetch('/api/quick',{method:'POST',headers:{'X-Notes':'1','Content-Type':'application/json'},body:JSON.stringify({text:i.value})});
+      l.textContent=r.ok?'Saved ✓':'Could not save';
+    }catch(err){l.textContent='Could not save'}
+    setTimeout(done,320);
+  }
+};
+addEventListener('focus',()=>i.focus());
+i.focus();
+</script></body></html>

@@ -1,0 +1,35 @@
+plugins { id 'com.android.application' version '9.1.0' }
+def releaseInfo = new groovy.json.JsonSlurper().parse(rootProject.file('../highhxapp/resources/release.json'))
+def keys = ['KEYSTORE','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD'].collectEntries { [(it):System.getenv("HIGHHX_ANDROID_"+it)] }
+android {
+    namespace 'com.highhx.app'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.highhx.app'
+        minSdk 29
+        targetSdk 36
+        versionName releaseInfo.version
+        versionCode (System.getenv('HIGHHX_VERSION_CODE') ?: '1').toInteger()
+    }
+    signingConfigs {
+        if (keys.values().every {it}) {
+            distribution {
+                storeFile file(keys.KEYSTORE)
+                storePassword keys.STORE_PASSWORD
+                keyAlias keys.KEY_ALIAS
+                keyPassword keys.KEY_PASSWORD
+            }
+        }
+    }
+    buildTypes { release { if (keys.values().every {it}) signingConfig signingConfigs.distribution } }
+    flavorDimensions += 'store'
+    productFlavors {
+        direct { dimension 'store'; applicationIdSuffix '.direct' }
+        play { dimension 'store' }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    playImplementation 'com.google.android.play:app-update:2.1.0'
+    playImplementation 'com.android.billingclient:billing:8.0.0'
+}

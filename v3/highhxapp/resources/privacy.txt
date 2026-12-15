@@ -1,0 +1,28 @@
+# highhxapp privacy
+
+**Your notes stay on your Mac.** highhxapp has no accounts, no servers of its own, no analytics, no ads and no crash reporting.
+
+## Where your data lives
+- Notes are plain `.md` files in your Notes folder (by default `~/Notes`). Pictures and files you attach are in `_assets`.
+- Settings and caches are small hidden files in the same folder (they start with `.jot-`).
+- Passwords and sign-in tokens you give highhxapp (email app password, Google/Microsoft tokens, GitHub token) are saved in one file in that folder that only your Mac user can read. They are not sent anywhere except to the service they belong to. They are left out of highhxapp's backups.
+- Automatic backups are zip files in `~/Library/Application Support/highhxapp/Backups`.
+- A log of the app starting and any errors is in `~/Library/Logs/highhxapp.log`.
+
+## When highhxapp uses the internet
+Only when you use a feature that needs it:
+- **Web clipper and link previews:** highhxapp fetches the page you ask for.
+- **Calendar links (iCal):** highhxapp downloads the calendar address you added.
+- **Email and calendar through your Mac's own accounts:** highhxapp asks the Mac's Mail and Calendar apps. They talk to your providers, not highhxapp.
+- **Email with an app password, or sign in with Google or Microsoft:** highhxapp talks to your mail provider's servers (IMAP, Gmail, Microsoft Graph).
+- **GitHub plugin:** highhxapp talks to api.github.com with your token.
+- **Voice notes:** the transcription is done by Apple's speech recognition on your Mac, and Apple may process it on its servers depending on your macOS settings.
+- **Checking for updates:** highhxapp asks GitHub for the latest release (once a day, or when you press the button). Only a normal web request is sent (your IP address and "highhxapp/version"). You can turn this off in Settings → Storage & about.
+- **Run code and the terminal:** these run on your Mac. Whatever you run can use the internet like any program.
+- **Share link:** if you turn it on, a teammate on the same Wi-Fi can open a link to your notes. It works only on your local network and only while sharing is on.
+
+## What highhxapp never does
+highhxapp never uploads your notes, never reads your files outside the folders you open, and never sends usage data about you.
+
+## Contact
+Questions: see the project page.

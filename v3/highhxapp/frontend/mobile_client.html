@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIGHHXAPP Mobile</title><link rel="stylesheet" href="/mobile.css"><link rel="manifest" href="/mobile.webmanifest"><script defer src="/mobile.js"></script></head>
+<body><main><header><h1>HIGHHXAPP</h1><div class="actions"><button id="sync">Sync</button><button id="signout">Lock</button></div></header>
+<form id="access"><label>Workspace access token <input name="token" type="password" required autocomplete="off"></label><button>Unlock workspace</button></form>
+<p role="status" id="status"></p>
+<section id="workspace" hidden>
+<div class="actions"><label>Search notes <input id="search" type="search"></label><button id="new">Quick note</button><button id="tasks">Tasks</button></div>
+<ul id="notes" aria-label="Notes"></ul><ul id="tasklist" hidden aria-label="Open tasks"></ul>
+<article id="editor" hidden><h2 id="title"></h2><label>Markdown <textarea id="body" rows="12" spellcheck="false"></textarea></label>
+<div class="actions"><button id="export">Export Markdown</button><button id="preview-button">Preview</button><label>Add attachment <input type="file" id="attachment" accept=".png,.jpg,.jpeg,.gif,.webp,.pdf,.txt,.csv,.md"></label></div>
+<div id="preview" hidden></div><ul id="attachments" aria-label="Attachments"></ul><section id="conflict" hidden></section></article>
+</section></main></body></html>

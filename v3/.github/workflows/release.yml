@@ -1,0 +1,27 @@
+name: Release candidate artifacts
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  artifacts:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build portable and macOS development packages
+        env:
+          RELEASE_TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+        run: |
+          args=(--output release-dist --portable linux --portable windows --macos)
+          if [[ -n "$RELEASE_TAG" ]]; then args+=(--expect-tag "$RELEASE_TAG"); fi
+          python scripts/release.py "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: highhxapp-release-candidates
+          path: release-dist/*
+          if-no-files-found: error

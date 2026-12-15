@@ -1,0 +1,89 @@
+name: Native delivery
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: Increasing release build number
+        type: number
+        required: true
+      channel:
+        type: choice
+        options: [stable, beta, nightly]
+        default: stable
+      signed:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    environment: ${{ inputs.signed && 'distribution' || 'development' }}
+    env:
+      HIGHHX_VERSION_CODE: ${{ inputs.code }}
+      HIGHHX_APK_FEED: ${{ vars.HIGHHX_APK_FEED }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: '17'}
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+        with: {gradle-version: '9.3.1'}
+      - run: python3 scripts/android_assets.py
+      - if: ${{ !inputs.signed }}
+        run: gradle -p android :app:assembleDirectDebug :app:bundlePlayDebug
+      - if: inputs.signed
+        shell: bash
+        env:
+          STORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          HIGHHX_ANDROID_STORE_PASSWORD: ${{ secrets.ANDROID_STORE_PASSWORD }}
+          HIGHHX_ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          HIGHHX_ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          CHANNEL: ${{ inputs.channel }}
+        run: |
+          set -euo pipefail
+          umask 077
+          : "${STORE:?}" "${HIGHHX_ANDROID_STORE_PASSWORD:?}" "${HIGHHX_ANDROID_KEY_ALIAS:?}" "${HIGHHX_ANDROID_KEY_PASSWORD:?}" "${HIGHHX_APK_FEED:?}"
+          export HIGHHX_ANDROID_KEYSTORE="$RUNNER_TEMP/distribution.jks"
+          trap 'rm -f "$HIGHHX_ANDROID_KEYSTORE"' EXIT
+          printf '%s' "$STORE" | base64 -d > "$HIGHHX_ANDROID_KEYSTORE"
+          gradle --no-daemon -p android :app:assembleDirectRelease :app:bundlePlayRelease
+          apk=$(find android/app/build/outputs/apk -name '*-release.apk' -print -quit)
+          python3 scripts/publish_updates.py "$apk" --channel "$CHANNEL" --output feeds --base "${HIGHHX_APK_FEED%/android.json}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Android-${{ inputs.channel }}
+          path: |
+            android/app/build/outputs/**/*.apk
+            android/app/build/outputs/**/*.aab
+            feeds/
+  mac:
+    runs-on: ${{ inputs.signed && 'self-hosted' || 'macos-15' }}
+    environment: ${{ inputs.signed && 'distribution' || 'development' }}
+    env:
+      HIGHHX_BUILD_NUMBER: ${{ inputs.code }}
+      CHANNEL: ${{ inputs.channel }}
+    steps:
+      - uses: actions/checkout@v4
+      - if: ${{ !inputs.signed }}
+        run: |
+          python3 app.py --build-app build/HIGHHXAPP.app --universal
+          python3 scripts/mac_packages.py build/HIGHHXAPP.app --output artifacts --local
+      - if: inputs.signed
+        env:
+          HIGHHX_MAC_DISTRIBUTION: direct
+        run: |
+          set -euo pipefail
+          : "${HIGHHX_MAC_SIGNING_IDENTITY:?}" "${HIGHHX_NOTARY_KEYCHAIN_PROFILE:?}" "${HIGHHX_INSTALLER_IDENTITY:?}" "${HIGHHX_SIGN_UPDATE:?}"
+          python3 scripts/release.py --macos --universal --output artifacts
+          archive=$(find artifacts -name '*.app.zip' -print -quit)
+          ditto -x -k "$archive" build
+          python3 scripts/mac_packages.py build/HIGHHXAPP.app --output artifacts
+          key="HIGHHX_FEED_$(echo "$CHANNEL" | tr '[:lower:]' '[:upper:]')"
+          feed="${!key}"
+          python3 scripts/publish_updates.py "$archive" --channel "$CHANNEL" --output artifacts --base "${feed%/appcast.xml}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macOS-universal-${{ inputs.channel }}
+          path: artifacts/

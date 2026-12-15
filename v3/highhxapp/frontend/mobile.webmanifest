@@ -1,0 +1,1 @@
+{"name": "HIGHHXAPP Mobile", "short_name": "HIGHHXAPP", "id": "/mobile", "start_url": "/mobile", "display": "standalone", "background_color": "#181c23", "theme_color": "#181c23", "icons": [{"src": "/mobile-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}

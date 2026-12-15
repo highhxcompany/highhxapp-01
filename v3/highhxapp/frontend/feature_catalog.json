@@ -1,0 +1,3719 @@
+{
+  "groups": [
+    {
+      "id": "home",
+      "label": "Home",
+      "description": "Overview and shortcuts",
+      "icon": "home"
+    },
+    {
+      "id": "knowledge",
+      "label": "Knowledge",
+      "description": "Notes, vaults and publishing",
+      "icon": "book"
+    },
+    {
+      "id": "development",
+      "label": "Development",
+      "description": "Code, source control and local processes",
+      "icon": "code"
+    },
+    {
+      "id": "data",
+      "label": "API and Databases",
+      "description": "Requests, endpoints and data exploration",
+      "icon": "database"
+    },
+    {
+      "id": "vibe",
+      "label": "AI and Vibe Coding",
+      "description": "Local prompts, context and project changes",
+      "icon": "spark"
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "description": "Planning, tasks and delivery",
+      "icon": "board"
+    },
+    {
+      "id": "productivity",
+      "label": "Productivity",
+      "description": "Schedule, focus and recorded work",
+      "icon": "clock"
+    },
+    {
+      "id": "freelance",
+      "label": "Freelance and CRM",
+      "description": "Clients, proposals and deliverables",
+      "icon": "briefcase"
+    },
+    {
+      "id": "career",
+      "label": "Career",
+      "description": "Applications, resumes and preparation",
+      "icon": "compass"
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "description": "Accounts, billing and cash flow",
+      "icon": "wallet"
+    },
+    {
+      "id": "creative",
+      "label": "Creative",
+      "description": "Canvas, media and analytical documents",
+      "icon": "shapes"
+    },
+    {
+      "id": "collaboration",
+      "label": "Collaboration",
+      "description": "Shared notes and synchronization",
+      "icon": "people"
+    },
+    {
+      "id": "extensions",
+      "label": "Extensions",
+      "description": "Packages and connected tools",
+      "icon": "package"
+    },
+    {
+      "id": "settings",
+      "label": "Settings",
+      "description": "Appearance, security and maintenance",
+      "icon": "settings"
+    }
+  ],
+  "features": [
+    {
+      "id": "text-expansion",
+      "name": "Text expansion",
+      "description": "Expand abbreviations and organize reusable snippets.",
+      "category": "productivity",
+      "subcategory": "Productivity",
+      "icon": "book",
+      "destination": {
+        "kind": "call",
+        "value": "textExpansion"
+      },
+      "keywords": [
+        "snippets",
+        "templates",
+        "abbreviations"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "macOS Accessibility"
+      ],
+      "availability": "available",
+      "requirements": [
+        "TEXT-001\u2013019"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "file-transfers",
+      "name": "File transfers",
+      "description": "Browse local and remote folders and verify queued transfers.",
+      "category": "development",
+      "subcategory": "File Management",
+      "icon": "package",
+      "destination": {
+        "kind": "call",
+        "value": "openTransfers"
+      },
+      "keywords": [
+        "file",
+        "transfers"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "XFER-001\u2013028"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "File Management"
+      ]
+    },
+    {
+      "id": "network-activity",
+      "name": "Network activity",
+      "description": "Inspect connections, preview ordered rules and manage the macOS firewall extension in signed builds.",
+      "category": "settings",
+      "subcategory": "Network and Security",
+      "icon": "compass",
+      "destination": {
+        "kind": "call",
+        "value": "openNetworkActivity"
+      },
+      "keywords": [
+        "network",
+        "activity",
+        "firewall",
+        "extension",
+        "filter",
+        "rules",
+        "connection",
+        "alerts",
+        "dns",
+        "profiles",
+        "bandwidth"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NET-001\u2013024"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Network and Security"
+      ]
+    },
+    {
+      "id": "image-studio",
+      "name": "Image studio",
+      "description": "Composite layers, paint masks and process image batches.",
+      "category": "creative",
+      "subcategory": "Creative Studio",
+      "icon": "shapes",
+      "destination": {
+        "kind": "call",
+        "value": "openImageStudio"
+      },
+      "keywords": [
+        "image",
+        "studio"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "IMG-001\u2013040"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Creative Studio"
+      ]
+    },
+    {
+      "id": "audio-studio",
+      "name": "Audio studio",
+      "description": "Mix, record and master microphone and system audio.",
+      "category": "creative",
+      "subcategory": "Capture and Recording",
+      "icon": "clock",
+      "destination": {
+        "kind": "call",
+        "value": "openAudioStudio"
+      },
+      "keywords": [
+        "audio",
+        "studio",
+        "recording",
+        "sound",
+        "trim",
+        "normalize",
+        "mp3",
+        "wav",
+        "aac",
+        "equalizer"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "AUDIO-001\u2013027"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Capture and Recording"
+      ]
+    },
+    {
+      "id": "window-layouts",
+      "name": "Window manager",
+      "description": "Snap windows and save application layouts across displays.",
+      "category": "settings",
+      "subcategory": "Window Management",
+      "icon": "panel",
+      "destination": {
+        "kind": "call",
+        "value": "windowLayouts"
+      },
+      "keywords": [
+        "snap",
+        "thirds",
+        "displays",
+        "restore"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "macOS Accessibility"
+      ],
+      "availability": "available",
+      "requirements": [
+        "WIN-001\u2013022"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Window Management"
+      ]
+    },
+    {
+      "id": "menu-manager",
+      "name": "Menu bar manager",
+      "description": "Organize HIGHHXAPP tools and widgets by active application.",
+      "category": "settings",
+      "subcategory": "System Utilities",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "menuManager"
+      },
+      "keywords": [
+        "status",
+        "menu",
+        "tray",
+        "widget",
+        "profile"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Native macOS shell for menu display. Accessibility is optional for discovery."
+      ],
+      "availability": "available",
+      "requirements": [
+        "BAR-001\u2013017"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "System Utilities"
+      ]
+    },
+    {
+      "id": "file-organizer",
+      "name": "File organizer",
+      "description": "Review ordered file rules, monitor folders and undo recent operations.",
+      "category": "productivity",
+      "subcategory": "File Management",
+      "icon": "database",
+      "destination": {
+        "kind": "call",
+        "value": "organizeFiles"
+      },
+      "keywords": [
+        "rules",
+        "files",
+        "organizer",
+        "tag",
+        "automation",
+        "archive"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "macOS Finder tags and Trash require access to the selected folder."
+      ],
+      "availability": "available",
+      "requirements": [
+        "ORG-001\u2013022"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "File Management"
+      ]
+    },
+    {
+      "id": "macros",
+      "name": "Macros and workflows",
+      "description": "Record tool actions and configure the launcher's workflows, triggers, conditions and retries.",
+      "category": "productivity",
+      "subcategory": "Automation",
+      "icon": "code",
+      "destination": {
+        "kind": "call",
+        "value": "macros"
+      },
+      "keywords": [
+        "automation",
+        "macro",
+        "keyboard",
+        "script",
+        "schedule"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "App activation, mouse and keyboard actions require the native macOS app."
+      ],
+      "availability": "available",
+      "requirements": [
+        "MACRO-001\u2013025"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Automation"
+      ]
+    },
+    {
+      "id": "input-profiles",
+      "name": "Gestures and shortcuts",
+      "description": "Configure app-specific gestures, mouse buttons, shortcut sequences and workflow triggers.",
+      "category": "settings",
+      "subcategory": "Automation",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "inputProfiles"
+      },
+      "keywords": [
+        "trackpad",
+        "gesture",
+        "input",
+        "mouse",
+        "keyboard",
+        "profile"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Native macOS shell for input events. Accessibility for global keyboard shortcuts and window placement."
+      ],
+      "availability": "available",
+      "requirements": [
+        "INPUT-001\u2013017"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Automation"
+      ]
+    },
+    {
+      "id": "command-center",
+      "name": "Launcher and command center",
+      "description": "Search apps, files, bookmarks and the clipboard shelf. Create commands and workflows.",
+      "category": "home",
+      "subcategory": "Automation",
+      "icon": "search",
+      "destination": {
+        "kind": "call",
+        "value": "commandCenter"
+      },
+      "keywords": [
+        "palette",
+        "spotlight",
+        "launcher",
+        "automation",
+        "script",
+        "workflows"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Spotlight and the system-wide shortcut require macOS."
+      ],
+      "availability": "available",
+      "requirements": [
+        "LAUNCH-001\u2013020",
+        "CMD-001\u2013019"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Automation"
+      ]
+    },
+    {
+      "id": "overview",
+      "name": "Overview",
+      "description": "Open the home dashboard and recent work.",
+      "category": "home",
+      "subcategory": "Overview and shortcuts",
+      "icon": "home",
+      "destination": {
+        "kind": "view",
+        "value": "home"
+      },
+      "keywords": [
+        "dashboard"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": true
+    },
+    {
+      "id": "search-notes",
+      "name": "Find notes",
+      "description": "Search note content, titles, tags and metadata.",
+      "category": "home",
+      "subcategory": "Overview and shortcuts",
+      "icon": "home",
+      "destination": {
+        "kind": "call",
+        "value": "switcher"
+      },
+      "keywords": [
+        "fts",
+        "search",
+        "files"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "SEARCH-001\u2013023"
+      ],
+      "quick": true
+    },
+    {
+      "id": "quick-note",
+      "name": "Quick capture",
+      "description": "Save a thought to the vault inbox.",
+      "category": "home",
+      "subcategory": "Overview and shortcuts",
+      "icon": "home",
+      "destination": {
+        "kind": "click",
+        "value": "fQuick"
+      },
+      "keywords": [
+        "inbox",
+        "quick",
+        "note"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "MAC-001"
+      ],
+      "quick": true
+    },
+    {
+      "id": "notes",
+      "name": "Note library",
+      "description": "Browse vault folders and open Markdown documents.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "view",
+        "value": "notes"
+      },
+      "keywords": [
+        "explorer",
+        "files",
+        "documents"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-001\u2013014"
+      ],
+      "quick": true
+    },
+    {
+      "id": "collections",
+      "name": "Note collections",
+      "description": "Save queries and navigate matching notes as the vault changes.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "call",
+        "value": "collections"
+      },
+      "keywords": [
+        "saved search",
+        "dynamic collection",
+        "smart folder"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-044"
+      ],
+      "quick": false
+    },
+    {
+      "id": "new-note",
+      "name": "New note",
+      "description": "Create a Markdown document in your current vault.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "call",
+        "value": "newNote"
+      },
+      "keywords": [
+        "create",
+        "write"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-001"
+      ],
+      "quick": true
+    },
+    {
+      "id": "new-folder",
+      "name": "New folder",
+      "description": "Create a folder for organizing notes.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "click",
+        "value": "fFolder"
+      },
+      "keywords": [
+        "directory"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-007"
+      ],
+      "quick": false
+    },
+    {
+      "id": "split-note",
+      "name": "Split notes",
+      "description": "Work on two notes side by side.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "call",
+        "value": "openSplitNotes"
+      },
+      "keywords": [
+        "editor",
+        "split"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-006"
+      ],
+      "quick": false
+    },
+    {
+      "id": "markdown-source",
+      "name": "Markdown source",
+      "description": "Edit source and inspect the live preview for the current note.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "note",
+        "value": "bSource"
+      },
+      "keywords": [
+        "markdown",
+        "source",
+        "editor",
+        "live",
+        "preview",
+        "split",
+        "typewriter",
+        "latex",
+        "math",
+        "mermaid",
+        "html",
+        "pdf",
+        "docx",
+        "themes",
+        "styles",
+        "citations",
+        "export"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-001\u2013004",
+        "MD-001\u2013031"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "note-aliases",
+      "name": "Edit note aliases",
+      "description": "Manage alternative titles used for link resolution.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "note-action",
+        "value": "aliases"
+      },
+      "keywords": [
+        "alternate names",
+        "wikilinks"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-031"
+      ],
+      "quick": false
+    },
+    {
+      "id": "note-focus",
+      "name": "Note focus mode",
+      "description": "Hide the workspace chrome while writing. Use Escape to exit.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "note-plugin",
+        "value": "Focus mode"
+      },
+      "keywords": [
+        "writing",
+        "fullscreen",
+        "distraction free"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-050\u2013051"
+      ],
+      "quick": false
+    },
+    {
+      "id": "note-export",
+      "name": "Copy or export note",
+      "description": "Copy a note or download its Markdown and HTML.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "note-plugin",
+        "value": "Copy or export this note"
+      },
+      "keywords": [
+        "export",
+        "download",
+        "plain text"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-054"
+      ],
+      "quick": false
+    },
+    {
+      "id": "markdown-slides",
+      "name": "Present note",
+      "description": "Use Markdown sections as slides from the current note.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "note",
+        "value": "bPresent"
+      },
+      "keywords": [
+        "presentation",
+        "slides"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-052\u2013053"
+      ],
+      "quick": false
+    },
+    {
+      "id": "note-history",
+      "name": "Note history",
+      "description": "Review revisions and restore a previous note version.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "note",
+        "value": "bHist"
+      },
+      "keywords": [
+        "diff",
+        "revision",
+        "restore",
+        "markdown",
+        "revisions"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-045\u2013049",
+        "MD-030"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "graph",
+      "name": "Knowledge graph",
+      "description": "Explore actual note links and filter relationships.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "click",
+        "value": "fGraph"
+      },
+      "keywords": [
+        "links",
+        "backlinks",
+        "tags"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-015\u2013020"
+      ],
+      "quick": false
+    },
+    {
+      "id": "notebooks",
+      "name": "Notebooks",
+      "description": "Edit IPYNB documents, checkpoints and local kernel output.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "lazy",
+        "value": "notebooks"
+      },
+      "keywords": [
+        "jupyter",
+        "ipynb",
+        "kernel"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Cell execution requires jupyter_client and an installed kernel."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "NOTEBOOK-001\u2013022"
+      ],
+      "quick": false
+    },
+    {
+      "id": "books",
+      "name": "Books and publishing",
+      "description": "Organize chapters and export a book in portable formats.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "click",
+        "value": "fBooks"
+      },
+      "keywords": [
+        "epub",
+        "pdf",
+        "docx",
+        "footnote",
+        "publishing"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PUBLISH-001\u2013025"
+      ],
+      "quick": false
+    },
+    {
+      "id": "vaults",
+      "name": "Vaults",
+      "description": "Manage vault profiles, folders and portable imports.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "click",
+        "value": "fVaults"
+      },
+      "keywords": [
+        "vault",
+        "obsidian",
+        "import",
+        "export"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-008\u2013009",
+        "NOTES-055\u2013056"
+      ],
+      "quick": false
+    },
+    {
+      "id": "reader",
+      "name": "Read aloud",
+      "description": "Open the reader and select text or a supported document.",
+      "category": "knowledge",
+      "subcategory": "Notes, vaults and publishing",
+      "icon": "book",
+      "destination": {
+        "kind": "click",
+        "value": "fRead"
+      },
+      "keywords": [
+        "tts",
+        "speech",
+        "pronunciation"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "ide",
+      "name": "Code editor",
+      "description": "Open a project with a file explorer, editor and development toolbar.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "call",
+        "value": "openIde"
+      },
+      "keywords": [
+        "ide",
+        "vscode",
+        "code",
+        "file"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "IDE-001\u201346"
+      ],
+      "quick": true
+    },
+    {
+      "id": "terminal",
+      "name": "Terminal",
+      "description": "Open the terminal panel for a local code project.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "ide",
+        "value": "terminal"
+      },
+      "keywords": [
+        "shell",
+        "bash",
+        "command",
+        "pty"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "POSIX terminal support is used on macOS and Linux."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "IDE-024"
+      ],
+      "quick": false
+    },
+    {
+      "id": "launcher",
+      "name": "Project launcher",
+      "description": "Start saved project, service, database and terminal commands.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "extra",
+        "value": "launcher"
+      },
+      "keywords": [
+        "launch",
+        "startup",
+        "commands"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-001"
+      ],
+      "quick": false
+    },
+    {
+      "id": "snippets",
+      "name": "Code snippets",
+      "description": "Save, search and reuse syntax-highlighted code snippets.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "extra",
+        "value": "snippets"
+      },
+      "keywords": [
+        "snippet",
+        "code",
+        "library"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-002"
+      ],
+      "quick": false
+    },
+    {
+      "id": "git",
+      "name": "Git source control",
+      "description": "Inspect status, branches, staging, history and local diffs.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "ide",
+        "value": "git"
+      },
+      "keywords": [
+        "source",
+        "control",
+        "stash",
+        "merge"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Git must be installed."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "GIT-001\u2013027",
+        "GIT-034"
+      ],
+      "quick": false
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "Work with pull requests and issues for the selected repository.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "ide",
+        "value": "github"
+      },
+      "keywords": [
+        "github",
+        "pr",
+        "issue"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Configure a GitHub credential and a supported remote."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "GIT-028\u2013035"
+      ],
+      "quick": false
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "description": "Inspect and manage containers, images, networks and volumes.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "lazy",
+        "value": "docker"
+      },
+      "keywords": [
+        "compose",
+        "container",
+        "image"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Install Docker and start its daemon."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "DOCKER-001\u2013013"
+      ],
+      "quick": false
+    },
+    {
+      "id": "ssh",
+      "name": "SSH development",
+      "description": "Connect with stored profiles and browse remote files.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "lazy",
+        "value": "ssh"
+      },
+      "keywords": [
+        "remote",
+        "ssh",
+        "host",
+        "keys"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Requires OpenSSH and access to the remote host."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "SSH-001\u2013010"
+      ],
+      "quick": false
+    },
+    {
+      "id": "debugger",
+      "name": "Debugger",
+      "description": "Set up a Debug Adapter Protocol session for a local project.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "ide",
+        "value": "debugger"
+      },
+      "keywords": [
+        "breakpoint",
+        "debug",
+        "dap"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Install a compatible debug adapter for your language."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "DAP-001\u2013017"
+      ],
+      "quick": false
+    },
+    {
+      "id": "language",
+      "name": "Language servers",
+      "description": "Configure language tools, completion and symbol navigation.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "ide",
+        "value": "language"
+      },
+      "keywords": [
+        "lsp",
+        "clangd",
+        "diagnostic"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Install a compatible language server."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "LSP-001\u2013036"
+      ],
+      "quick": false
+    },
+    {
+      "id": "development-tools",
+      "name": "Development tools",
+      "description": "Manage project environments, testing, profiling and dependencies.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "ide",
+        "value": "development"
+      },
+      "keywords": [
+        "tests",
+        "dependencies",
+        "build",
+        "profiler"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "IDE-027\u2013046"
+      ],
+      "quick": false
+    },
+    {
+      "id": "environment",
+      "name": "Environment manager",
+      "description": "Edit .env files and manage protected environment variables.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "extra",
+        "value": "environment"
+      },
+      "keywords": [
+        "dotenv",
+        "secrets",
+        "keychain"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Protected values require a system credential store."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "EXTRA-003"
+      ],
+      "quick": false
+    },
+    {
+      "id": "ports",
+      "name": "Ports and process logs",
+      "description": "Inspect local listeners and stream project logs.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "extra",
+        "value": "processes"
+      },
+      "keywords": [
+        "ports",
+        "processes",
+        "logs",
+        "lsof"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "System-wide discovery uses POSIX lsof and ps."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "EXTRA-004\u2013005"
+      ],
+      "quick": false
+    },
+    {
+      "id": "logs",
+      "name": "Log viewer",
+      "description": "Find a project process and stream its output with text and error filters.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "extra",
+        "value": "logs"
+      },
+      "keywords": [
+        "logging",
+        "stdout",
+        "stderr",
+        "process output"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "System-wide discovery uses POSIX lsof and ps."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "EXTRA-005"
+      ],
+      "quick": false
+    },
+    {
+      "id": "deployments",
+      "name": "Deployments",
+      "description": "Run deployment commands and review history and service checks.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "extra",
+        "value": "deployments"
+      },
+      "keywords": [
+        "deployment",
+        "health",
+        "status"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Configure deployment commands and credentials for your infrastructure."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "EXTRA-007"
+      ],
+      "quick": false
+    },
+    {
+      "id": "project-health",
+      "name": "Project health",
+      "description": "Inspect dependencies and run supported build and audit tools.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "extra",
+        "value": "health"
+      },
+      "keywords": [
+        "vulnerabilities",
+        "audit",
+        "build"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Some checks require installed package tools and registry access."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "EXTRA-008"
+      ],
+      "quick": false
+    },
+    {
+      "id": "api",
+      "name": "HTTP and API testing",
+      "description": "Send HTTP requests and manage collections, variables and test assertions.",
+      "category": "data",
+      "subcategory": "Requests, endpoints and data exploration",
+      "icon": "database",
+      "destination": {
+        "kind": "lazy",
+        "value": "api"
+      },
+      "keywords": [
+        "postman",
+        "rest",
+        "graphql",
+        "oauth"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "HTTP-001\u2013030",
+        "HTTP-033\u2013043"
+      ],
+      "quick": false
+    },
+    {
+      "id": "websocket",
+      "name": "WebSocket testing",
+      "description": "Open the API client at its WebSocket connection and message controls.",
+      "category": "data",
+      "subcategory": "Requests, endpoints and data exploration",
+      "icon": "database",
+      "destination": {
+        "kind": "lazy",
+        "value": "api-websocket"
+      },
+      "keywords": [
+        "websocket",
+        "subscription"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "HTTP-031\u2013032",
+        "HTTP-035"
+      ],
+      "quick": false
+    },
+    {
+      "id": "mock",
+      "name": "API mock server",
+      "description": "Configure exact local endpoints with response headers, status and timing.",
+      "category": "data",
+      "subcategory": "Requests, endpoints and data exploration",
+      "icon": "database",
+      "destination": {
+        "kind": "extra",
+        "value": "mock"
+      },
+      "keywords": [
+        "mock",
+        "fixture",
+        "localhost"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Requires permission to bind a loopback port."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "EXTRA-006"
+      ],
+      "quick": false
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite Explorer",
+      "description": "Browse SQLite files and run queries or confirmed record updates.",
+      "category": "data",
+      "subcategory": "Requests, endpoints and data exploration",
+      "icon": "database",
+      "destination": {
+        "kind": "click",
+        "value": "fSqlite"
+      },
+      "keywords": [
+        "sql",
+        "editor",
+        "query",
+        "relational"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "SQL-001",
+        "SQL-006\u2013029"
+      ],
+      "quick": false
+    },
+    {
+      "id": "network-databases",
+      "name": "Network databases",
+      "description": "Manage PostgreSQL and MySQL connections and queries.",
+      "category": "data",
+      "subcategory": "Requests, endpoints and data exploration",
+      "icon": "database",
+      "destination": {
+        "kind": "lazy",
+        "value": "databases"
+      },
+      "keywords": [
+        "postgres",
+        "mysql",
+        "credentials"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Requires the selected driver and access to a server."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "SQL-002\u2013005"
+      ],
+      "quick": false
+    },
+    {
+      "id": "record-views",
+      "name": "Vault databases",
+      "description": "Open the note collection and choose table, board, calendar or gallery views.",
+      "category": "data",
+      "subcategory": "Requests, endpoints and data exploration",
+      "icon": "database",
+      "destination": {
+        "kind": "call",
+        "value": "allRecords"
+      },
+      "keywords": [
+        "table",
+        "kanban",
+        "database",
+        "gallery"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "RECORD-001\u2013013"
+      ],
+      "quick": false
+    },
+    {
+      "id": "prompts",
+      "name": "Prompt library",
+      "description": "Store and version prompt text locally.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "prompts"
+      },
+      "keywords": [
+        "prompt",
+        "ai",
+        "clipboard"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-009"
+      ],
+      "quick": false
+    },
+    {
+      "id": "context",
+      "name": "Export coding context",
+      "description": "Select files to assemble a portable local context document.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "changes-context"
+      },
+      "keywords": [
+        "source",
+        "ai",
+        "files",
+        "export"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-010"
+      ],
+      "quick": false
+    },
+    {
+      "id": "checkpoints",
+      "name": "Project checkpoints",
+      "description": "Save selected files and preview a restore.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "changes-checkpoints"
+      },
+      "keywords": [
+        "backup",
+        "snapshot",
+        "undo"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-011"
+      ],
+      "quick": false
+    },
+    {
+      "id": "patches",
+      "name": "Patch manager",
+      "description": "Preview changes and apply a text patch against an expected revision.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "changes-patches"
+      },
+      "keywords": [
+        "diff",
+        "patch",
+        "git",
+        "restore"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-012"
+      ],
+      "quick": false
+    },
+    {
+      "id": "live-preview",
+      "name": "Live browser preview",
+      "description": "View a running loopback development server with manual or timed refresh.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "preview-live"
+      },
+      "keywords": [
+        "localhost",
+        "refresh",
+        "website"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-013"
+      ],
+      "quick": false
+    },
+    {
+      "id": "inspector",
+      "name": "Visual website inspector",
+      "description": "Inspect layout and inline styles from local HTML.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "preview-inspect"
+      },
+      "keywords": [
+        "css",
+        "elements",
+        "dimensions"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-014"
+      ],
+      "quick": false
+    },
+    {
+      "id": "feature-tracker",
+      "name": "Feature tracker",
+      "description": "Track requirements, priorities, status and blockers.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "features"
+      },
+      "keywords": [
+        "requirements",
+        "implementation",
+        "priorities"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-015"
+      ],
+      "quick": false
+    },
+    {
+      "id": "instructions",
+      "name": "Instruction files",
+      "description": "Review and edit project instruction files such as AGENTS.md.",
+      "category": "vibe",
+      "subcategory": "Local prompts, context and project changes",
+      "icon": "spark",
+      "destination": {
+        "kind": "extra",
+        "value": "changes-instructions"
+      },
+      "keywords": [
+        "claude",
+        "agents",
+        "copilot"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-016"
+      ],
+      "quick": false
+    },
+    {
+      "id": "projects",
+      "name": "Project dashboard",
+      "description": "Open a project dashboard with progress and planning controls.",
+      "category": "projects",
+      "subcategory": "Planning, tasks and delivery",
+      "icon": "board",
+      "destination": {
+        "kind": "project",
+        "value": "dashboard"
+      },
+      "keywords": [
+        "milestones",
+        "sprints",
+        "progress",
+        "statistics"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PROJECT-001\u2013035",
+        "TASK-006",
+        "TASK-022"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "project-tasks",
+      "name": "Project tasks",
+      "description": "Edit project tasks or choose Planner for the inbox, upcoming deadlines and checklists.",
+      "category": "projects",
+      "subcategory": "Planning, tasks and delivery",
+      "icon": "board",
+      "destination": {
+        "kind": "project",
+        "value": "list"
+      },
+      "keywords": [
+        "subtasks",
+        "assignments",
+        "planner",
+        "inbox",
+        "today",
+        "upcoming",
+        "someday",
+        "area",
+        "checklist",
+        "recurring",
+        "deadlines",
+        "reminders",
+        "capture",
+        "sync",
+        "archive"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PROJECT-003\u2013013",
+        "TASK-001\u2013005",
+        "TASK-007\u2013014",
+        "TASK-016\u2013018",
+        "TASK-020\u2013021",
+        "TASK-023\u2013025"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "project-board",
+      "name": "Kanban board",
+      "description": "Track work in project status columns.",
+      "category": "projects",
+      "subcategory": "Planning, tasks and delivery",
+      "icon": "board",
+      "destination": {
+        "kind": "project",
+        "value": "board"
+      },
+      "keywords": [
+        "board",
+        "kanban"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PROJECT-016"
+      ],
+      "quick": false
+    },
+    {
+      "id": "project-timeline",
+      "name": "Project timeline",
+      "description": "Review scheduled work and dates.",
+      "category": "projects",
+      "subcategory": "Planning, tasks and delivery",
+      "icon": "board",
+      "destination": {
+        "kind": "project",
+        "value": "timeline"
+      },
+      "keywords": [
+        "timeline",
+        "gantt"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PROJECT-017\u2013018"
+      ],
+      "quick": false
+    },
+    {
+      "id": "project-calendar",
+      "name": "Project calendar",
+      "description": "See scheduled tasks and milestones by date.",
+      "category": "projects",
+      "subcategory": "Planning, tasks and delivery",
+      "icon": "board",
+      "destination": {
+        "kind": "project",
+        "value": "calendar"
+      },
+      "keywords": [
+        "due date",
+        "schedule",
+        "milestone",
+        "icalendar",
+        "export",
+        "deadlines"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PROJECT-019",
+        "TASK-015"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "project-dependencies",
+      "name": "Task dependencies",
+      "description": "Inspect prerequisites and critical work.",
+      "category": "projects",
+      "subcategory": "Planning, tasks and delivery",
+      "icon": "board",
+      "destination": {
+        "kind": "project",
+        "value": "dependencies"
+      },
+      "keywords": [
+        "graph",
+        "critical",
+        "path",
+        "task",
+        "dependencies"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PROJECT-013\u2013015",
+        "TASK-019"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "calendar",
+      "name": "Calendar",
+      "description": "Review integrated calendar events and meeting links.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "click",
+        "value": "fAgenda"
+      },
+      "keywords": [
+        "calendar",
+        "schedule"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Optional calendar and email connections are configured in settings."
+      ],
+      "availability": "configuration",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "daily",
+      "name": "Daily note",
+      "description": "Open today\u2019s note.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "click",
+        "value": "fToday"
+      },
+      "keywords": [
+        "today",
+        "journal"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-025"
+      ],
+      "quick": true
+    },
+    {
+      "id": "weekly",
+      "name": "Weekly note",
+      "description": "Open the current weekly note.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "period",
+        "value": "week"
+      },
+      "keywords": [
+        "week",
+        "journal"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-026"
+      ],
+      "quick": false
+    },
+    {
+      "id": "monthly",
+      "name": "Monthly note",
+      "description": "Open the current monthly note.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "period",
+        "value": "month"
+      },
+      "keywords": [
+        "month",
+        "journal"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-027"
+      ],
+      "quick": false
+    },
+    {
+      "id": "meetings",
+      "name": "Meeting notes",
+      "description": "Track meeting notes, participants, agendas and decisions.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "extra",
+        "value": "meetings"
+      },
+      "keywords": [
+        "meeting",
+        "agenda"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-029"
+      ],
+      "quick": false
+    },
+    {
+      "id": "focus-sessions",
+      "name": "Focus sessions",
+      "description": "Start a Pomodoro, set short and long breaks, and track daily focus goals.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "call",
+        "value": "focusSessions"
+      },
+      "keywords": [
+        "pomodoro",
+        "timer",
+        "goals",
+        "break",
+        "blocking",
+        "websites",
+        "apps",
+        "ambient",
+        "sounds",
+        "profiles",
+        "schedule",
+        "projects",
+        "sync"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Enable the built-in Pomodoro timer plugin."
+      ],
+      "availability": "available",
+      "requirements": [
+        "FOCUS-001\u2013023"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "time",
+      "name": "Time tracking",
+      "description": "Start or log time against a project or task.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "productivity",
+        "value": "time"
+      },
+      "keywords": [
+        "timer",
+        "time",
+        "focus",
+        "pomodoro"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PRODUCT-001\u2013009"
+      ],
+      "quick": false
+    },
+    {
+      "id": "habits",
+      "name": "Habits",
+      "description": "Manage habit check-ins, streaks and history.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "productivity",
+        "value": "habits"
+      },
+      "keywords": [
+        "streak",
+        "routine"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PRODUCT-010\u2013012"
+      ],
+      "quick": false
+    },
+    {
+      "id": "goals",
+      "name": "Goals",
+      "description": "Track personal goals and milestones.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "productivity",
+        "value": "goals"
+      },
+      "keywords": [
+        "objective",
+        "milestones"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PRODUCT-013\u2013014"
+      ],
+      "quick": false
+    },
+    {
+      "id": "planner",
+      "name": "Planner",
+      "description": "Organize daily, weekly and monthly work.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "productivity",
+        "value": "planner"
+      },
+      "keywords": [
+        "planner",
+        "schedule"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PRODUCT-015\u2013017"
+      ],
+      "quick": false
+    },
+    {
+      "id": "reminders",
+      "name": "Reminders",
+      "description": "Create and manage scheduled reminders.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "productivity",
+        "value": "reminders"
+      },
+      "keywords": [
+        "notifications",
+        "recurring"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PRODUCT-018\u2013019"
+      ],
+      "quick": false
+    },
+    {
+      "id": "timesheets",
+      "name": "Timesheets",
+      "description": "Summarize stored working hours and export CSV.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "extra",
+        "value": "timesheets"
+      },
+      "keywords": [
+        "timesheet",
+        "export"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-031"
+      ],
+      "quick": false
+    },
+    {
+      "id": "standup",
+      "name": "Daily standup",
+      "description": "Prepare a standup from actual project tasks.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "extra",
+        "value": "standup"
+      },
+      "keywords": [
+        "completed",
+        "planned",
+        "blockers"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-030"
+      ],
+      "quick": false
+    },
+    {
+      "id": "journal",
+      "name": "Work journal",
+      "description": "Keep a dated record of accomplishments and challenges.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "extra",
+        "value": "journal"
+      },
+      "keywords": [
+        "journal",
+        "log"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-032"
+      ],
+      "quick": false
+    },
+    {
+      "id": "reports",
+      "name": "Professional reports",
+      "description": "Generate daily, weekly or monthly time and work reports.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "extra",
+        "value": "report_builder"
+      },
+      "keywords": [
+        "report",
+        "templates"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-034"
+      ],
+      "quick": false
+    },
+    {
+      "id": "productivity-dashboard",
+      "name": "Productivity overview",
+      "description": "Review time, habits and personal planning at a glance.",
+      "category": "productivity",
+      "subcategory": "Schedule, focus and recorded work",
+      "icon": "clock",
+      "destination": {
+        "kind": "productivity",
+        "value": "dashboard"
+      },
+      "keywords": [
+        "dashboard",
+        "habits",
+        "goals"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PRODUCT-020\u2013025"
+      ],
+      "quick": false
+    },
+    {
+      "id": "clients",
+      "name": "Clients",
+      "description": "Find and manage customer records and associated work.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "crm",
+        "value": "clients"
+      },
+      "keywords": [
+        "customers",
+        "crm",
+        "documents"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "CRM-001\u2013021"
+      ],
+      "quick": false
+    },
+    {
+      "id": "contacts",
+      "name": "CRM contacts",
+      "description": "Browse contacts and associated client information.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "crm",
+        "value": "contacts"
+      },
+      "keywords": [
+        "people",
+        "communication"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "CRM-002"
+      ],
+      "quick": false
+    },
+    {
+      "id": "companies",
+      "name": "Companies",
+      "description": "Manage company records in the CRM.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "crm",
+        "value": "companies"
+      },
+      "keywords": [
+        "company",
+        "crm"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "CRM-003"
+      ],
+      "quick": false
+    },
+    {
+      "id": "deals",
+      "name": "Deal pipeline",
+      "description": "Manage deals, stages and follow-ups.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "crm",
+        "value": "pipeline"
+      },
+      "keywords": [
+        "sales",
+        "lead",
+        "revenue"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "CRM-004\u2013009"
+      ],
+      "quick": false
+    },
+    {
+      "id": "crm-reports",
+      "name": "CRM reports",
+      "description": "Review pipeline and customer activity.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "crm",
+        "value": "reports"
+      },
+      "keywords": [
+        "crm",
+        "analytics"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "CRM-016\u2013017"
+      ],
+      "quick": false
+    },
+    {
+      "id": "portal",
+      "name": "Client portal",
+      "description": "Prepare a private viewer snapshot and selected deliverables.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "extra",
+        "value": "portal"
+      },
+      "keywords": [
+        "client",
+        "secure",
+        "files"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Configure HTTPS collaboration and install pycrdt."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "EXTRA-017"
+      ],
+      "quick": false
+    },
+    {
+      "id": "agreements",
+      "name": "Proposals and agreements",
+      "description": "Draft editable proposals, contracts and NDAs.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "extra",
+        "value": "proposals"
+      },
+      "keywords": [
+        "contracts",
+        "nda",
+        "pdf"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-018"
+      ],
+      "quick": false
+    },
+    {
+      "id": "quotes",
+      "name": "Quotation calculator",
+      "description": "Estimate scope, expense and margin.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "extra",
+        "value": "quotation"
+      },
+      "keywords": [
+        "estimate",
+        "profit",
+        "cost"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-021"
+      ],
+      "quick": false
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "description": "Create project entries and print a portfolio.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "extra",
+        "value": "portfolio"
+      },
+      "keywords": [
+        "portfolio",
+        "showcase"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-022"
+      ],
+      "quick": false
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "description": "Review connected mail and convert messages to notes or tasks.",
+      "category": "freelance",
+      "subcategory": "Clients, proposals and deliverables",
+      "icon": "briefcase",
+      "destination": {
+        "kind": "click",
+        "value": "fMail"
+      },
+      "keywords": [
+        "mail",
+        "communication"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Configure an email provider in settings."
+      ],
+      "availability": "configuration",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "jobs",
+      "name": "Job applications",
+      "description": "Track applications, roles, links, stages and deadlines.",
+      "category": "career",
+      "subcategory": "Applications, resumes and preparation",
+      "icon": "compass",
+      "destination": {
+        "kind": "extra",
+        "value": "applications"
+      },
+      "keywords": [
+        "job",
+        "search",
+        "career"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-023"
+      ],
+      "quick": false
+    },
+    {
+      "id": "resumes",
+      "name": "Resumes",
+      "description": "Write, compare and print role-specific resumes.",
+      "category": "career",
+      "subcategory": "Applications, resumes and preparation",
+      "icon": "compass",
+      "destination": {
+        "kind": "extra",
+        "value": "resumes"
+      },
+      "keywords": [
+        "cv",
+        "ats",
+        "versions",
+        "pdf"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-024\u2013025"
+      ],
+      "quick": false
+    },
+    {
+      "id": "referrals",
+      "name": "Referrals",
+      "description": "Track contacts, requests and outcomes.",
+      "category": "career",
+      "subcategory": "Applications, resumes and preparation",
+      "icon": "compass",
+      "destination": {
+        "kind": "extra",
+        "value": "referrals"
+      },
+      "keywords": [
+        "referral",
+        "follow",
+        "up"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-026"
+      ],
+      "quick": false
+    },
+    {
+      "id": "interviews",
+      "name": "Interview preparation",
+      "description": "Organize exercises, schedules and interview notes.",
+      "category": "career",
+      "subcategory": "Applications, resumes and preparation",
+      "icon": "compass",
+      "destination": {
+        "kind": "extra",
+        "value": "interviews"
+      },
+      "keywords": [
+        "dsa",
+        "system",
+        "design"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-027"
+      ],
+      "quick": false
+    },
+    {
+      "id": "practice",
+      "name": "Coding practice",
+      "description": "Track manual coding practice and challenge links.",
+      "category": "career",
+      "subcategory": "Applications, resumes and preparation",
+      "icon": "compass",
+      "destination": {
+        "kind": "extra",
+        "value": "practice"
+      },
+      "keywords": [
+        "leetcode",
+        "codeforces",
+        "github"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-028"
+      ],
+      "quick": false
+    },
+    {
+      "id": "finance",
+      "name": "Finance dashboard",
+      "description": "Review account balances, budgets, savings and cash flow.",
+      "category": "finance",
+      "subcategory": "Accounts, billing and cash flow",
+      "icon": "wallet",
+      "destination": {
+        "kind": "finance",
+        "value": "overview"
+      },
+      "keywords": [
+        "money",
+        "cashflow"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "FINANCE-001\u2013018"
+      ],
+      "quick": false
+    },
+    {
+      "id": "accounts",
+      "name": "Accounts and categories",
+      "description": "Manage accounts, currencies and transaction categories.",
+      "category": "finance",
+      "subcategory": "Accounts, billing and cash flow",
+      "icon": "wallet",
+      "destination": {
+        "kind": "finance",
+        "value": "accounts"
+      },
+      "keywords": [
+        "account",
+        "ledger",
+        "currency"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "FINANCE-004\u2013007"
+      ],
+      "quick": false
+    },
+    {
+      "id": "transactions",
+      "name": "Transactions",
+      "description": "Manage income, spending, transfers and receipts.",
+      "category": "finance",
+      "subcategory": "Accounts, billing and cash flow",
+      "icon": "wallet",
+      "destination": {
+        "kind": "finance",
+        "value": "transactions"
+      },
+      "keywords": [
+        "expenses",
+        "income",
+        "csv"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "FINANCE-002\u2013003",
+        "FINANCE-019\u2013021"
+      ],
+      "quick": false
+    },
+    {
+      "id": "finance-recurring",
+      "name": "Recurring transactions",
+      "description": "Review and configure scheduled ledger entries.",
+      "category": "finance",
+      "subcategory": "Accounts, billing and cash flow",
+      "icon": "wallet",
+      "destination": {
+        "kind": "finance",
+        "value": "recurring"
+      },
+      "keywords": [
+        "expense",
+        "income",
+        "schedule"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "FINANCE-010"
+      ],
+      "quick": false
+    },
+    {
+      "id": "invoices",
+      "name": "Invoices",
+      "description": "Create invoices from line items and manage payment history.",
+      "category": "finance",
+      "subcategory": "Accounts, billing and cash flow",
+      "icon": "wallet",
+      "destination": {
+        "kind": "finance",
+        "value": "invoices"
+      },
+      "keywords": [
+        "invoice",
+        "pdf",
+        "tax"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "FINANCE-022\u2013032"
+      ],
+      "quick": false
+    },
+    {
+      "id": "billing",
+      "name": "Hourly billing",
+      "description": "Create an invoice from recorded project time.",
+      "category": "finance",
+      "subcategory": "Accounts, billing and cash flow",
+      "icon": "wallet",
+      "destination": {
+        "kind": "extra",
+        "value": "billing"
+      },
+      "keywords": [
+        "bill",
+        "time",
+        "hourly"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-019"
+      ],
+      "quick": false
+    },
+    {
+      "id": "payments",
+      "name": "Payment tracker",
+      "description": "Review pending, overdue and received invoice amounts.",
+      "category": "finance",
+      "subcategory": "Accounts, billing and cash flow",
+      "icon": "wallet",
+      "destination": {
+        "kind": "extra",
+        "value": "payments"
+      },
+      "keywords": [
+        "payments",
+        "receivable"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-020"
+      ],
+      "quick": false
+    },
+    {
+      "id": "canvas",
+      "name": "Canvas and whiteboards",
+      "description": "Organize cards, links, drawings and diagrams on a canvas.",
+      "category": "creative",
+      "subcategory": "Canvas, media and analytical documents",
+      "icon": "shapes",
+      "destination": {
+        "kind": "click",
+        "value": "fCanvas"
+      },
+      "keywords": [
+        "whiteboard",
+        "draw",
+        "image"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "CANVAS-001\u2013043"
+      ],
+      "quick": false
+    },
+    {
+      "id": "diagrams",
+      "name": "Diagrams and equations",
+      "description": "Render and export diagrams and LaTeX.",
+      "category": "creative",
+      "subcategory": "Canvas, media and analytical documents",
+      "icon": "shapes",
+      "destination": {
+        "kind": "click",
+        "value": "fDiagrams"
+      },
+      "keywords": [
+        "mermaid",
+        "plantuml",
+        "math"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "DIAGRAM-001\u2013020"
+      ],
+      "quick": false
+    },
+    {
+      "id": "spreadsheets",
+      "name": "Spreadsheets and charts",
+      "description": "Work with formulas, charts and spreadsheet import/export.",
+      "category": "creative",
+      "subcategory": "Canvas, media and analytical documents",
+      "icon": "shapes",
+      "destination": {
+        "kind": "click",
+        "value": "fWorkbooks"
+      },
+      "keywords": [
+        "excel",
+        "xlsx",
+        "chart",
+        "pivot"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "SHEET-001\u2013033",
+        "FORMULA-001\u2013019"
+      ],
+      "quick": false
+    },
+    {
+      "id": "capture",
+      "name": "Screen capture",
+      "description": "Capture screenshots and recordings with available platform tools.",
+      "category": "creative",
+      "subcategory": "Capture and Recording",
+      "icon": "shapes",
+      "destination": {
+        "kind": "lazy",
+        "value": "capture"
+      },
+      "keywords": [
+        "record",
+        "screenshot",
+        "annotate",
+        "screen",
+        "recording",
+        "gif",
+        "ocr",
+        "redaction",
+        "region",
+        "microphone",
+        "clipboard",
+        "pin",
+        "scrolling",
+        "delay",
+        "shortcuts"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Native capture requires platform permission."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "CAPTURE-001\u2013027",
+        "UTIL-004",
+        "IMG-001\u2013006",
+        "UTIL-005",
+        "SHOT-001\u2013032"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Capture and Recording"
+      ]
+    },
+    {
+      "id": "toolbox",
+      "name": "Conversion and utilities",
+      "description": "Browse file conversions and local media, formatting and data utilities.",
+      "category": "creative",
+      "subcategory": "Canvas, media and analytical documents",
+      "icon": "shapes",
+      "destination": {
+        "kind": "call",
+        "value": "openToolbox"
+      },
+      "keywords": [
+        "pdf",
+        "media",
+        "convert",
+        "resize"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "rooms",
+      "name": "Shared workspaces",
+      "description": "Open collaborative rooms, comments and role management.",
+      "category": "collaboration",
+      "subcategory": "Shared notes and synchronization",
+      "icon": "people",
+      "destination": {
+        "kind": "click",
+        "value": "fCollaborate"
+      },
+      "keywords": [
+        "permissions",
+        "comments",
+        "review"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Remote invitations require configured HTTPS and pycrdt."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "COLLAB-001\u2013027"
+      ],
+      "quick": false
+    },
+    {
+      "id": "knowledge-base",
+      "name": "Team knowledge base",
+      "description": "Organize internal documents and publish selected content.",
+      "category": "collaboration",
+      "subcategory": "Shared notes and synchronization",
+      "icon": "people",
+      "destination": {
+        "kind": "extra",
+        "value": "knowledge"
+      },
+      "keywords": [
+        "wiki",
+        "documentation",
+        "team"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "EXTRA-033"
+      ],
+      "quick": false
+    },
+    {
+      "id": "sync",
+      "name": "Vault synchronization",
+      "description": "Configure providers, sync files and resolve conflicts.",
+      "category": "collaboration",
+      "subcategory": "Shared notes and synchronization",
+      "icon": "people",
+      "destination": {
+        "kind": "click",
+        "value": "fSync"
+      },
+      "keywords": [
+        "icloud",
+        "webdav",
+        "git",
+        "conflicts"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "SYNC-001\u2013026"
+      ],
+      "quick": false
+    },
+    {
+      "id": "sharing",
+      "name": "Sharing preferences",
+      "description": "Review local sharing and web clipper settings.",
+      "category": "collaboration",
+      "subcategory": "Shared notes and synchronization",
+      "icon": "people",
+      "destination": {
+        "kind": "settings",
+        "value": "Sharing & clipper"
+      },
+      "keywords": [
+        "share",
+        "clipper"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "COLLAB-024\u2013026"
+      ],
+      "quick": false
+    },
+    {
+      "id": "plugins",
+      "name": "Plugin Studio",
+      "description": "Review, edit and manage installed plugins.",
+      "category": "extensions",
+      "subcategory": "Packages and connected tools",
+      "icon": "package",
+      "destination": {
+        "kind": "click",
+        "value": "fPlug"
+      },
+      "keywords": [
+        "extension",
+        "install",
+        "sdk"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PLUGIN-001\u2013039"
+      ],
+      "quick": false
+    },
+    {
+      "id": "marketplace",
+      "name": "Marketplace",
+      "description": "Find and manage community packages and themes.",
+      "category": "extensions",
+      "subcategory": "Packages and connected tools",
+      "icon": "package",
+      "destination": {
+        "kind": "click",
+        "value": "fMarket"
+      },
+      "keywords": [
+        "packages",
+        "community",
+        "registry"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "MARKET-001\u2013025"
+      ],
+      "quick": false
+    },
+    {
+      "id": "integrations",
+      "name": "Integrations",
+      "description": "Configure supported calendar and email integrations.",
+      "category": "extensions",
+      "subcategory": "Packages and connected tools",
+      "icon": "package",
+      "destination": {
+        "kind": "settings",
+        "value": "Calendar & email"
+      },
+      "keywords": [
+        "oauth",
+        "account",
+        "calendar",
+        "email"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "preferences",
+      "name": "Preferences and themes",
+      "description": "Choose appearance, text size, workspace layout and themes.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "settings",
+        "value": "Appearance"
+      },
+      "keywords": [
+        "appearance",
+        "themes",
+        "accent"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "UI-001\u2013014",
+        "UI-026\u2013030"
+      ],
+      "quick": false
+    },
+    {
+      "id": "shortcuts",
+      "name": "Keyboard shortcuts",
+      "description": "Review application and platform shortcut settings.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "settings",
+        "value": "Shortcuts"
+      },
+      "keywords": [
+        "keyboard",
+        "commands"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "UI-017",
+        "MAC-002"
+      ],
+      "quick": false
+    },
+    {
+      "id": "storage",
+      "name": "Storage, backups and updates",
+      "description": "Review local storage, backup actions and application updates.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "settings",
+        "value": "Storage & about"
+      },
+      "keywords": [
+        "backup",
+        "restore",
+        "update"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "DATA-015\u2013017",
+        "BUILD-011\u2013019"
+      ],
+      "quick": false
+    },
+    {
+      "id": "integrity",
+      "name": "Database integrity",
+      "description": "Check application database schema and integrity.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "openStorageHealth"
+      },
+      "keywords": [
+        "sqlite",
+        "health",
+        "corruption"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "DATA-015"
+      ],
+      "quick": false
+    },
+    {
+      "id": "background",
+      "name": "Background operations",
+      "description": "Review progress and control queued workspace tasks.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "openBackgroundQueue"
+      },
+      "keywords": [
+        "queue",
+        "job",
+        "progress"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PERF-001\u2013006"
+      ],
+      "quick": false
+    },
+    {
+      "id": "security",
+      "name": "Security activity",
+      "description": "Review sanitized security activity recorded by the workspace.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "openSecurityAudit"
+      },
+      "keywords": [
+        "audit",
+        "access",
+        "security"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "SEC-027"
+      ],
+      "quick": false
+    },
+    {
+      "id": "trash",
+      "name": "Recently deleted",
+      "description": "Restore or remove deleted notes.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "click",
+        "value": "fTrash"
+      },
+      "keywords": [
+        "trash",
+        "restore",
+        "recovery"
+      ],
+      "permissions": "reader",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "run-snippet",
+      "name": "Run a code snippet",
+      "description": "Run explicitly selected code with an installed local runtime.",
+      "category": "development",
+      "subcategory": "Code, source control and local processes",
+      "icon": "code",
+      "destination": {
+        "kind": "call",
+        "value": "codeRunner"
+      },
+      "keywords": [],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "IDE-032",
+        "IDE-033"
+      ],
+      "quick": false
+    },
+    {
+      "id": "search-index",
+      "name": "Search index maintenance",
+      "description": "Check or rebuild the derived vault search index.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "searchIndex"
+      },
+      "keywords": [],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "SEARCH-018",
+        "SEARCH-019"
+      ],
+      "quick": false
+    },
+    {
+      "id": "diagnostics",
+      "name": "Application diagnostics",
+      "description": "Read and export the existing sanitized diagnostics summary.",
+      "category": "settings",
+      "subcategory": "Appearance, security and maintenance",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "diagnostics"
+      },
+      "keywords": [],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "mobile",
+      "name": "Mobile workspace setup",
+      "description": "Check whether scoped mobile access is configured.",
+      "category": "collaboration",
+      "subcategory": "Shared notes and synchronization",
+      "icon": "people",
+      "destination": {
+        "kind": "call",
+        "value": "mobileSetup"
+      },
+      "keywords": [],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "PLATFORM-015\u2013026"
+      ],
+      "quick": false
+    },
+    {
+      "id": "reminder-preferences",
+      "name": "Reminder and phone settings",
+      "description": "Configure phone notifications and delivery preferences.",
+      "category": "settings",
+      "subcategory": "Preferences",
+      "icon": "settings",
+      "destination": {
+        "kind": "settings",
+        "value": "Reminders & phone"
+      },
+      "keywords": [
+        "phone",
+        "notification"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "plugin-settings",
+      "name": "Plugin settings",
+      "description": "Manage plugin preferences and access.",
+      "category": "settings",
+      "subcategory": "Preferences",
+      "icon": "settings",
+      "destination": {
+        "kind": "settings",
+        "value": "Plugins"
+      },
+      "keywords": [
+        "extensions",
+        "add-ons"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "note-graph",
+      "name": "Local note graph",
+      "description": "Explore outgoing links and backlinks around one note.",
+      "category": "knowledge",
+      "subcategory": "Note actions",
+      "icon": "book",
+      "destination": {
+        "kind": "note",
+        "value": "bGraph"
+      },
+      "keywords": [
+        "graph",
+        "links",
+        "backlinks"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-019"
+      ],
+      "quick": false
+    },
+    {
+      "id": "note-attachment",
+      "name": "Attach files to a note",
+      "description": "Add documents and media to a Markdown note.",
+      "category": "knowledge",
+      "subcategory": "Note actions",
+      "icon": "book",
+      "destination": {
+        "kind": "note",
+        "value": "bAtt"
+      },
+      "keywords": [
+        "upload",
+        "attachment",
+        "media"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "NOTES-042"
+      ],
+      "quick": false
+    },
+    {
+      "id": "note-calendar",
+      "name": "Add a note to the calendar",
+      "description": "Schedule an event from an existing note.",
+      "category": "knowledge",
+      "subcategory": "Note actions",
+      "icon": "book",
+      "destination": {
+        "kind": "note",
+        "value": "bCal"
+      },
+      "keywords": [
+        "event",
+        "schedule"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "note-voice",
+      "name": "Record a voice note",
+      "description": "Capture a voice note using the existing microphone controls.",
+      "category": "knowledge",
+      "subcategory": "Note actions",
+      "icon": "book",
+      "destination": {
+        "kind": "note",
+        "value": "bMic"
+      },
+      "keywords": [
+        "voice",
+        "microphone",
+        "recording"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Microphone permission and a supported recording platform."
+      ],
+      "availability": "configuration",
+      "requirements": [],
+      "quick": false
+    },
+    {
+      "id": "disk-inventory",
+      "name": "Disk analyzer",
+      "description": "Scan storage and review macOS cleanup, uninstall, startup, running apps, Trash and schedules.",
+      "category": "settings",
+      "subcategory": "File Management",
+      "icon": "database",
+      "destination": {
+        "kind": "call",
+        "value": "diskInventory"
+      },
+      "keywords": [
+        "storage",
+        "disk",
+        "duplicates",
+        "large files",
+        "old files",
+        "cleaner",
+        "uninstaller",
+        "login items",
+        "caches",
+        "temporary files",
+        "background processes"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "UTIL-001",
+        "CLN-001\u2013028",
+        "DISK-001\u2013020"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "File Management",
+        "System Utilities"
+      ]
+    },
+    {
+      "id": "system-monitor",
+      "name": "System monitor",
+      "description": "Track CPU history, memory, disk capacity and processes, with battery and network readings where available.",
+      "category": "settings",
+      "subcategory": "System Utilities",
+      "icon": "settings",
+      "destination": {
+        "kind": "call",
+        "value": "systemMonitor"
+      },
+      "keywords": [
+        "cpu",
+        "ram",
+        "processes",
+        "disk",
+        "diagnostics"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "UTIL-002",
+        "MON-001\u2013028"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "System Utilities"
+      ]
+    },
+    {
+      "id": "calculation-documents",
+      "name": "Calculation documents",
+      "description": "Save multiline calculations with variables, percentages, units, dates, loans, tax, interest and bitwise operations.",
+      "category": "productivity",
+      "subcategory": "Productivity",
+      "icon": "code",
+      "destination": {
+        "kind": "call",
+        "value": "calculations"
+      },
+      "keywords": [
+        "calculator",
+        "math",
+        "scientific",
+        "conversion"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [],
+      "availability": "available",
+      "requirements": [
+        "UTIL-003",
+        "CALC-001\u2013025"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "Productivity"
+      ]
+    },
+    {
+      "id": "clipboard-shelf",
+      "name": "Clipboard shelf",
+      "description": "Save selected clipboard text locally, search it, and copy it back.",
+      "category": "productivity",
+      "subcategory": "System Utilities",
+      "icon": "book",
+      "destination": {
+        "kind": "call",
+        "value": "clipboardShelf"
+      },
+      "keywords": [
+        "clipboard",
+        "paste",
+        "history",
+        "text"
+      ],
+      "permissions": "owner",
+      "platform": "desktop",
+      "dependencies": [
+        "Clipboard read and write permission in the current runtime."
+      ],
+      "availability": "configuration",
+      "requirements": [
+        "UTIL-006",
+        "CLIP-001\u2013023"
+      ],
+      "quick": false,
+      "utilityAreas": [
+        "System Utilities"
+      ]
+    }
+  ]
+}

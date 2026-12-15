@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+
+android/.gradle/
+android/local.properties
+android/**/build/
+*.jks
+*.keystore
+
+android/app/src/main/assets/

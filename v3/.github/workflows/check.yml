@@ -1,0 +1,33 @@
+name: Application checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    env:
+      JOT_FAKE_MAC: '1'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned developer tools
+        run: python -m pip install -r scripts/dev-requirements.txt
+      - name: Validate application syntax
+        run: python -m compileall -q highhxapp app.py
+      - name: Check launcher
+        run: python app.py --version
+      - name: Static analysis
+        run: python -m ruff check .
+      - name: Type checks
+        run: python -m mypy
+      - name: App tests
+        run: python -m pytest

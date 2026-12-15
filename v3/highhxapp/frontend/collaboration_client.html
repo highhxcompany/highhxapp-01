@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIGHHXAPP collaboration</title>
+<link rel="stylesheet" href="/room.css">
+<script src="/room.js" defer></script>
+<script src="/room-entry.js" defer></script>
+</head>
+<body>
+<main>
+<h1>HIGHHXAPP collaboration</h1>
+<form id="join">
+<label>Invitation <input name="invitation" required autocomplete="off"></label>
+<label>Display name <input name="name" maxlength="80" required autocomplete="nickname"></label>
+<button type="submit">Join room</button>
+</form>
+<p id="status" role="status"></p>
+<button id="leave" type="button" hidden>Leave this browser session</button>
+<section id="workspace" hidden aria-label="Collaboration room"></section>
+</main>
+</body>
+</html>

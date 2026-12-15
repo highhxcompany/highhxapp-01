@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>HIGHHXAPP</title>
+<style>body{width:330px;font:14px system-ui;padding:14px;color-scheme:light dark;color:CanvasText;background:Canvas}button,input,textarea{font:inherit;padding:8px;border:1px solid GrayText;border-radius:7px;margin:3px 0}textarea,input{width:100%;box-sizing:border-box}button{cursor:pointer}ul{padding:0;list-style:none}button:hover{outline:2px solid Highlight}output{display:block;margin:8px 0}summary{padding:9px 0}</style>
+<strong>HIGHHXAPP</strong>
+<output role="status" id="status"></output>
+<button id="page">Clip page</button> <button id="selection">Selection</button> <button id="capture">Screenshot</button>
+<textarea id="note" placeholder="Quick note or task" rows="3"></textarea>
+<button id="save">Save note</button> <button id="task">Add task</button> <button id="bookmark">Bookmark</button>
+<details><summary>Saved bookmarks</summary><ul id="links"></ul></details>
+<input type="search" id="search" placeholder="Search HIGHHXAPP folder"><ul id="results"></ul>
+<details><summary>Focus</summary><input id="sites" placeholder="example.org, example.com"><input type="number" min="1" max="720" value="25" id="minutes" aria-label="Minutes">
+<button id="start">Start focus</button><button id="stop">Stop and unblock</button></details>
+<script src="popup.js"></script>

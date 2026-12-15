@@ -1,0 +1,64 @@
+</style></head>
+<body><progress id="workspaceProgress" aria-label="Workspace request in progress" hidden></progress>
+<div id="app">
+  <nav id="activity-rail" aria-label="Workspaces" hidden></nav>
+  <aside id="side" aria-label="Workspace sidebar">
+    <header id="shell-sidebar-head" hidden></header>
+    <nav id="shell-context" aria-label="Workspace tools" hidden></nav>
+    <div class="search"><span id="sico"></span><input id="q" placeholder="Search" spellcheck="false" autocomplete="off"><button id="sclear" class="hide" title="Clear">✕</button></div>
+    <div id="tree"></div>
+    <div class="foot"><button id="fToday" title="Today's note (⌘D)"></button><button id="fQuick" title="Quick capture (⌘K)"></button><button id="fFolder" title="New folder (⇧⌘N)"></button><button id="fRead" title="Read aloud (⇧⌘R)"></button><button id="fAgenda" title="Your calendar"></button><button id="fMail" title="Your email"></button><button id="fPlug" title="Plugin Studio"></button><button id="fCode" title="Code editor and terminal"></button></div>
+    <div class="foot2"><button id="fMoreWorkspaces" title="Open developer and professional workspaces">Workspaces</button><button id="fVaults" title="Manage workspaces and vault interoperability">Vaults</button><button id="fCollaborate" title="Open collaboration rooms">Collaborate</button><button id="fMarket" title="Open package marketplace">Marketplace</button><button id="fCapture" title="Open screen capture">Capture</button><button id="fNotebooks" title="Open Jupyter notebooks">Notebooks</button><button id="fHTTP" title="Open API testing workspace">API</button><button id="fSync" title="Open vault synchronization">Sync</button><button id="fDiagrams" title="Open diagrams and equations">Diagrams</button><button id="fWorkbooks" title="Open spreadsheets">Sheets</button><button id="fBooks" title="Open book publishing">Books</button><button id="fCRM" title="Open client and deal management">CRM</button><button id="fFinance" title="Open personal finance">Finance</button><button id="fProductivity" title="Open personal productivity">Productivity</button><button id="fProjects" title="Open projects and tasks">Projects</button><button id="fCanvas" title="Open infinite canvas">Canvas</button><button id="fSqlite" title="Inspect SQLite vault databases">SQLite</button><button id="fPeriod" title="Open weekly or monthly note">Periodic</button><button id="fGraph" title="Open knowledge graph">Graph</button><button id="fTrash"></button><button id="fSet" title="Settings (⌘,)"></button></div>
+  </aside>
+  <div id="grip"></div>
+  <main id="main">
+    <header id="shell-header" hidden aria-label="Workspace navigation"></header>
+    <nav id="shell-tabs" aria-label="Open workspaces" hidden></nav>
+    <div id="bar">
+      <div class="bc"><button id="bcf"></button><span id="bcs" style="opacity:.5">/</span><span id="bcpar"></span><span id="bct"></span></div>
+      <span style="flex:1"></span>
+      <span id="pres"></span>
+      <span id="status"></span>
+      <button class="ib" id="bCal" title="Add to calendar"></button>
+      <button class="ib" id="bListen" title="Read aloud"></button>
+      <button class="ib" id="bMic" title="Record a voice note"></button>
+      <button class="ib" id="bAtt" title="Attach a file, image, video, PDF or spreadsheet"></button>
+      <button class="ib" id="bSplitNote" title="Open split note editor">Split notes</button><button class="ib" id="bSource" title="Open Markdown source">Markdown</button>
+      <button class="ib" id="bPresent" title="Present Markdown slides">Present</button>
+      <button class="ib" id="bGraph" title="Show links around this note">Graph</button>
+      <button class="ib" id="bHist" title="Version history"></button>
+      <button class="ib" id="bPin" title="Pin"></button>
+      <button class="ib" id="bDel" title="Move to Recently Deleted"></button>
+    </div>
+    <nav id="note-tabs" aria-label="Open notes" hidden></nav>
+    <div id="doc" class="hide">
+      <div id="scroll"><div class="wrap">
+        <button id="pico" title="Page icon"></button>
+        <input id="title" placeholder="Title" spellcheck="false" autocomplete="off">
+        <div id="props"></div>
+        <div id="blocks"></div>
+        <div id="subs"></div>
+        <div id="cmts"></div>
+        <div id="links"></div>
+      </div></div>
+      <aside id="shell-inspector" aria-label="Note inspector" hidden></aside>
+    </div>
+    <div id="empty">
+      <div id="home"></div>
+      <div style="font-size:42px;opacity:.5" id="eico"></div>
+      <div style="font-size:16px;color:var(--text);font-weight:600">Nothing open</div>
+      <small>Press <span class="kbd">⌘</span> <span class="kbd">D</span> for today's note · <span class="kbd">⌘</span> <span class="kbd">N</span> for a new note<br><span class="kbd">⌘</span> <span class="kbd">P</span> to jump to any note · paste or drop images, videos, PDFs and spreadsheets into a note</small>
+    </div>
+    <div id="trashv" class="hide"></div>
+    <div id="dbv" class="hide"></div>
+    <div id="agv" class="hide"></div>
+    <div id="mlv" class="hide"></div>
+    <div id="pgv" class="hide"></div>
+    <div id="idv" class="hide"></div>
+    <section id="tool-directory" class="hide" aria-label="All tools"></section>
+    <footer id="shell-status" hidden></footer>
+  </main>
+</div>
+<input type="file" id="file" multiple class="hide">
+<div id="toast"></div>
+<script>

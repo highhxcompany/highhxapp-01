@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+ <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+ <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+ <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+ <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="HIGHHXAPP" android:theme="@style/AppTheme" android:icon="@drawable/icon">
+  <provider android:name="com.highhx.app.ScanProvider" android:authorities="${applicationId}.scan" android:exported="false" android:grantUriPermissions="true"/>
+  <activity android:name="com.highhx.app.Main" android:exported="true" android:windowSoftInputMode="adjustResize" android:enableOnBackInvokedCallback="false">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+   <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
+   <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="highhxapp" android:host="workspace"/></intent-filter>
+  </activity>
+  <service android:name="com.highhx.app.Sync" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true"/>
+  <receiver android:name="com.highhx.app.Widget" android:exported="false">
+   <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+   <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget"/>
+  </receiver>
+  <receiver android:name="com.highhx.app.Focus" android:exported="false"/>
+ </application>
+</manifest>

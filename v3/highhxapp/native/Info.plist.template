@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>highhxapp</string>
+<key>CFBundleDisplayName</key><string>highhxapp</string>
+<key>CFBundleIdentifier</key><string>@BUNDLEID@</string>
+<key>CFBundleExecutable</key><string>highhxapp</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>@VERSION@</string>
+<key>NSHumanReadableCopyright</key><string>highhxapp — your notes stay on your Mac.</string>
+<key>CFBundleVersion</key><string>@BUILD@</string>
+<key>LSMinimumSystemVersion</key><string>11.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>CFBundleURLTypes</key><array><dict><key>CFBundleURLName</key><string>com.highhx.app.workspace</string><key>CFBundleURLSchemes</key><array><string>highhxapp</string></array></dict></array>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSAppleEventsUsageDescription</key><string>highhxapp reads your Calendar and Mail so you can see meetings and emails inside highhxapp. Focus can also inspect the active Safari or Chrome tab URL to enforce your foreground restrictions.</string>
+<key>NSCameraUsageDescription</key><string>Show your webcam on screen recordings when you select the camera overlay.</string>
+<key>NSMicrophoneUsageDescription</key><string>Record voice notes and mix microphone audio in Audio Studio.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Record system or selected application sound in Audio Studio.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>highhxapp writes out your voice notes as text.</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+</dict></plist>
